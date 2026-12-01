@@ -5,6 +5,9 @@
 
 Here are some ideas to get you started:
 
+1）Create a repository for front end design
+2) TBD
+
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
