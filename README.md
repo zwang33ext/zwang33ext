@@ -1,7 +1,9 @@
 ## Hi there 👋
 
-1）Create a repository for front end design
-2) TBD
+- 🔭 I’m currently working on ...
+
+  1）Create a repository for front end design
+  2) TBD
 
 <!--
 **zwang33ext/zwang33ext** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
