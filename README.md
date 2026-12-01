@@ -5,13 +5,12 @@
   1）Create a repository for front end design
   2) TBD
 
+- ⚡ Fun fact: I know nothing Jon Snow
+
 <!--
 **zwang33ext/zwang33ext** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
-
-1）Create a repository for front end design
-2) TBD
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
